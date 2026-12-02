@@ -23,7 +23,7 @@ REPO_GROUPS=(
   "Core|MobilityDB"
   "Language bindings|PyMEOS PyMEOS-CFFI JMEOS MEOS.NET MEOS.js GoMEOS meos-rs"
   "Databases and stream processors|MobilityDuck MobilitySpark MobilityFlink MobilityKafka MobilityNebula"
-  "APIs and catalog|MobilityAPI MobilityAPI-Python MEOS-API"
+  "APIs and catalog|MobilityAPI MEOS-API"
   "Benchmark, index and workshop|MobilityDB-BerlinMOD mest MobilityDB-workshop"
 )
 # The groups whose total is that of the bindings
@@ -78,7 +78,6 @@ for g in "${REPO_GROUPS[@]}"; do
       read -r files blank comment code < <(awk '/^SUM:/{print $2, $3, $4, $5}' "$WORK/$r.cloc")
       nd=$(awk '/^SUM:/{print $5}' "$WORK/$r.nodata.cloc")
       main=$(awk "$LANGS" "$WORK/$r.nodata.cloc")
-      if [ "$r" = MobilityAPI-Python ]; then link+="²"; fi
     fi
     ROWS+="| $link | $c | $files | $blank | $comment | $code | $nd | $main |"$'\n'
     GT[$name]=$((GT[$name]+code)); GN[$name]=$((GN[$name]+nd))
@@ -118,8 +117,6 @@ echo
 echo "¹ MobilityNebula is a fork of [NebulaStream](https://github.com/nebulastream/nebulastream); its"
 echo "row counts the files it adds or modifies over its NebulaStream base $NESBASE"
 echo "(\`cloc --diff\`). The full tree is $(echo "| $FULL |" | perl -pe "$GROUPING" | tr -d '| ') lines of code."
-echo
-echo "² cloc reads the stored outputs of the Jupyter notebooks as comment lines."
 echo
 echo "## Notes"
 echo
