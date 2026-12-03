@@ -107,7 +107,6 @@ Each binding follows its language community's naming convention.
 - **[MobilityFlink-Deck](https://github.com/MobilityDB/MobilityFlink-Deck)** — [deck.gl](https://deck.gl/) on the Flink stream layer.
 - **[MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers)** — [OpenLayers](https://openlayers.org/).
 - **[MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet)** — [Leaflet](https://leafletjs.com/).
-- **[MobilityQGIS](https://github.com/MobilityDB/MobilityQGIS)** — [QGIS](https://qgis.org/) integration.
 - **[MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer)** — [GeoServer](https://geoserver.org/).
 - **[MOVE](https://github.com/MobilityDB/move)** — QGIS plugin for visualizing MobilityDB query results.
 
@@ -165,6 +164,7 @@ Preserved in read-only form for historical reference and to keep existing links 
 - **[MobilityAPI-Python](https://github.com/MobilityDB/MobilityAPI-Python)** → [MobilityAPI](https://github.com/MobilityDB/MobilityAPI)
 - **[MobilityPySpark](https://github.com/MobilityDB/MobilityPySpark)** → [MobilitySpark](https://github.com/MobilityDB/MobilitySpark)
 - **[Franchise](https://github.com/MobilityDB/Franchise)** → the Jupyter notebooks of [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2)
+- **[MobilityQGIS](https://github.com/MobilityDB/MobilityQGIS)** → [MOVE](https://github.com/MobilityDB/move)
 
 ## Where to start
 
