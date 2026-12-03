@@ -115,10 +115,10 @@ Each binding follows its language community's naming convention.
 - **[MobilityDB-AWS](https://github.com/MobilityDB/MobilityDB-AWS)** — deployment recipes and images for Amazon Web Services.
 - **[MobilityDB-Azure](https://github.com/MobilityDB/MobilityDB-Azure)** — deployment recipes and images for Microsoft Azure.
 - **[MobilityDB-GCP](https://github.com/MobilityDB/MobilityDB-GCP)** — deployment recipes and images for Google Cloud Platform.
-- **[MobilityDB-docker](https://github.com/MobilityDB/MobilityDB-docker)** — official Docker images for MobilityDB.
 
 ### 📦 Packaging / distribution
 
+- **[MobilityDB-docker](https://github.com/MobilityDB/MobilityDB-docker)** — official Docker images for MobilityDB.
 - **[meos-feedstock](https://github.com/MobilityDB/meos-feedstock)** — conda-forge feedstock for the MEOS C library.
 - **[pymeos-feedstock](https://github.com/MobilityDB/pymeos-feedstock)** — conda-forge feedstock for PyMEOS.
 - **[pymeos-cffi-feedstock](https://github.com/MobilityDB/pymeos-cffi-feedstock)** — conda-forge feedstock for PyMEOS-CFFI.
