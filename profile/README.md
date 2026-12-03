@@ -110,7 +110,6 @@ Each binding follows its language community's naming convention.
 - **[MobilityQGIS](https://github.com/MobilityDB/MobilityQGIS)** — [QGIS](https://qgis.org/) integration.
 - **[MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer)** — [GeoServer](https://geoserver.org/).
 - **[MOVE](https://github.com/MobilityDB/move)** — QGIS plugin for visualizing MobilityDB query results.
-- **[Franchise](https://github.com/MobilityDB/Franchise)** — notebook SQL client for exploring MobilityDB / MEOS-backed SQL.
 
 ### 🟦 Cloud and deployment
 
@@ -165,6 +164,7 @@ Preserved in read-only form for historical reference and to keep existing links 
 - **[pg_mfserv](https://github.com/MobilityDB/pg_mfserv)** → [MobilityAPI](https://github.com/MobilityDB/MobilityAPI)
 - **[MobilityAPI-Python](https://github.com/MobilityDB/MobilityAPI-Python)** → [MobilityAPI](https://github.com/MobilityDB/MobilityAPI)
 - **[MobilityPySpark](https://github.com/MobilityDB/MobilityPySpark)** → [MobilitySpark](https://github.com/MobilityDB/MobilitySpark)
+- **[Franchise](https://github.com/MobilityDB/Franchise)** → the Jupyter notebooks of [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2)
 
 ## Where to start
 
