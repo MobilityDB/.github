@@ -104,7 +104,6 @@ Each binding follows its language community's naming convention.
 
 - **[MobilityDeck](https://github.com/MobilityDB/MobilityDeck)** — [deck.gl](https://deck.gl/) over MapLibre, trips drawn through MEOS.js.
 - **[MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples)** — MEOS.js in the browser: deck.gl animations and [JupyterLite](https://jupyterlite.readthedocs.io/) notebooks.
-- **[MobilityFlink-Deck](https://github.com/MobilityDB/MobilityFlink-Deck)** — [deck.gl](https://deck.gl/) over a MobilityFlink stream.
 - **[MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers)** — [OpenLayers](https://openlayers.org/).
 - **[MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet)** — [Leaflet](https://leafletjs.com/).
 - **[MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer)** — [GeoServer](https://geoserver.org/).
@@ -165,6 +164,7 @@ Preserved in read-only form for historical reference and to keep existing links 
 - **[MobilityPySpark](https://github.com/MobilityDB/MobilityPySpark)** → [MobilitySpark](https://github.com/MobilityDB/MobilitySpark)
 - **[Franchise](https://github.com/MobilityDB/Franchise)** → the Jupyter notebooks of [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2)
 - **[MobilityQGIS](https://github.com/MobilityDB/MobilityQGIS)** → [MOVE](https://github.com/MobilityDB/move)
+- **[MobilityFlink-Deck](https://github.com/MobilityDB/MobilityFlink-Deck)** → [MobilityDeck](https://github.com/MobilityDB/MobilityDeck), under `stream/`
 
 ## Where to start
 
