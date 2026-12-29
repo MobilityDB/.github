@@ -89,7 +89,7 @@ Each binding follows its language community's naming convention.
 - **[PyMEOS](https://github.com/MobilityDB/PyMEOS)** — Python; the reference binding, built on the CFFI layer [PyMEOS-CFFI](https://github.com/MobilityDB/PyMEOS-CFFI), and the basis for MobilityPandas; examples in [PyMEOS-Examples](https://github.com/MobilityDB/PyMEOS-Examples).
 - **[JMEOS](https://github.com/MobilityDB/JMEOS)** — Java / JVM; also backs the MobilityFlink and MobilityKafka stream layers via `MEOSBridge`; examples in [JMEOS-Examples](https://github.com/MobilityDB/JMEOS-Examples).
 - **[GoMEOS](https://github.com/MobilityDB/GoMEOS)** — Go; idiomatic wrappers over the MEOS C ABI; examples in [GoMEOS-Examples](https://github.com/MobilityDB/GoMEOS-Examples).
-- **[meos-rs](https://github.com/MobilityDB/meos-rs)** — Rust; safe bindings to MEOS.
+- **[meos-rs](https://github.com/MobilityDB/meos-rs)** — Rust; safe bindings to MEOS; examples in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples).
 - **[MEOS.NET](https://github.com/MobilityDB/MEOS.NET)** — .NET / C#; MEOS for the .NET runtime; examples in [MEOS.NET-Examples](https://github.com/MobilityDB/MEOS.NET-Examples).
 - **[MEOS.js](https://github.com/MobilityDB/MEOS.js)** — JavaScript / TypeScript; MEOS in the browser and Node; examples in [MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples).
 
