@@ -33,7 +33,7 @@ The figure uses these category colors. When adding a new node, match the convent
 | Language bindings | `#a855f7` | PyMEOS, JMEOS, meos-rs, GoMEOS, MEOS.NET, MEOS.js |
 | Tooling | `#a16207` | MEOS-API |
 | Application platforms | `#eab308` | Spark, Flink, Kafka, Nebula, Pandas, OpenTripPlanner, MapMatching |
-| Visualization | `#f97316` | Deck, OpenLayers, Leaflet, QGIS, GeoServer, move |
+| Visualization | `#f97316` | Deck, OpenLayers, Leaflet, Notebooks, GeoServer, MOVE (QGIS) |
 | Cloud | `#0891b2` | AWS, Azure, GCP, docker |
 
 Datasets / benchmarks / education / research / archived projects are intentionally not on the figure to keep it readable; they're covered in the org page tables.
