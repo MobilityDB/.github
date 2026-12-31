@@ -91,7 +91,7 @@ Each binding follows its language community's naming convention.
 - **[GoMEOS](https://github.com/MobilityDB/GoMEOS)** — Go; idiomatic wrappers over the MEOS C ABI; examples in [GoMEOS-Examples](https://github.com/MobilityDB/GoMEOS-Examples).
 - **[meos-rs](https://github.com/MobilityDB/meos-rs)** — Rust; safe bindings to MEOS; examples in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples).
 - **[MEOS.NET](https://github.com/MobilityDB/MEOS.NET)** — .NET / C#; MEOS for the .NET runtime; examples in [MEOS.NET-Examples](https://github.com/MobilityDB/MEOS.NET-Examples).
-- **[MEOS.js](https://github.com/MobilityDB/MEOS.js)** — JavaScript / TypeScript; MEOS in the browser and Node; examples in [MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples).
+- **[MEOS.js](https://github.com/MobilityDB/MEOS.js)** — JavaScript / TypeScript; MEOS in the browser and Node; examples in [MEOS.js-Examples](https://github.com/MobilityDB/MEOS.js-Examples).
 
 ### 🟨 Application platforms
 
@@ -102,14 +102,14 @@ Each binding follows its language community's naming convention.
 
 ### 🟧 Visualization and UI integrations
 
-Each viewer animates the trips of any engine: it reads them from a file of MEOS values or from a collection of [MobilityAPI](https://github.com/MobilityDB/MobilityAPI), and computes with MEOS where it runs, through [MEOS.js](https://github.com/MobilityDB/MEOS.js) in the browser and [PyMEOS-CFFI](https://github.com/MobilityDB/PyMEOS-CFFI) in QGIS. The engine is a setting of MobilityAPI, so a viewer holds no code for one. What the viewers share is stated in their [specification](https://github.com/MobilityDB/MobilityDB/blob/master/doc/specs/meos-viewers.md), the queries behind a map in the chapter *Visualizing Temporal Values* of the MobilityDB manual, and the [demo of the workshop](https://github.com/MobilityDB/MobilityDB-workshop/tree/master/demo) runs any viewer over any engine on one machine.
+Each viewer animates the trips of any engine: it reads them from a file of MEOS values or from a collection of [MobilityAPI](https://github.com/MobilityDB/MobilityAPI), and computes with MEOS where it runs, through [MEOS.js](https://github.com/MobilityDB/MEOS.js) in the browser and [PyMEOS-CFFI](https://github.com/MobilityDB/PyMEOS-CFFI) in QGIS. The engine is a setting of MobilityAPI, so a viewer holds no code for one. What the viewers share is stated in their [specification](https://github.com/MobilityDB/MobilityDB/blob/master/doc/specs/meos-viewers.md), the queries behind a map in the chapter *Visualizing Temporal Values* of the MobilityDB manual, and the [demo of the workshop](https://github.com/MobilityDB/MobilityWorkshop/tree/master/demo) runs any viewer over any engine on one machine.
 
 - **[MobilityDeck](https://github.com/MobilityDB/MobilityDeck)** · [deck.gl](https://deck.gl/) — many trips on the graphics card, over MapLibre: files, collections, vector tiles, moving shapes, and live streams on one clock with the stored trips.
 - **[MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers)** · [OpenLayers](https://openlayers.org/) — trips together with other layers and OGC services.
 - **[MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet)** · [Leaflet](https://leafletjs.com/) — the lightest web page.
-- **[MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer)** · [GeoServer](https://geoserver.org/) — trips over their paths, which MobilityDB computes and a GeoServer publishes.
+- **[MobilityWMS](https://github.com/MobilityDB/MobilityWMS)** · [GeoServer](https://geoserver.org/) and [MapServer](https://mapserver.org/) — trips over their paths, which MobilityDB computes and the map server publishes as any other layer (WMS and WFS).
 - **[MOVE](https://github.com/MobilityDB/move)** · [QGIS](https://qgis.org/) — a plugin for the desktop: the trips of a MobilityDB query, of a file or of a collection, played with the temporal controller.
-- **Notebooks** · [Jupyter](https://jupyter.org/) — trips read and computed with MEOS in the language of each binding: Python in [PyMEOS-Examples](https://github.com/MobilityDB/PyMEOS-Examples), JavaScript in [MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples), some of them running in the browser, Java in [JMEOS-Examples](https://github.com/MobilityDB/JMEOS-Examples), Go in [GoMEOS-Examples](https://github.com/MobilityDB/GoMEOS-Examples) and Rust in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples); in SQL, those of [MobilityDuck](https://github.com/MobilityDB/MobilityDuck/tree/main/examples); and those of the two volumes of the book, [MobilityDataScienceBook](https://github.com/MobilityDB/MobilityDataScienceBook) and [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2).
+- **Notebooks** · [Jupyter](https://jupyter.org/) — trips read and computed with MEOS in the language of each binding: Python in [PyMEOS-Examples](https://github.com/MobilityDB/PyMEOS-Examples), JavaScript in [MEOS.js-Examples](https://github.com/MobilityDB/MEOS.js-Examples), some of them running in the browser, Java in [JMEOS-Examples](https://github.com/MobilityDB/JMEOS-Examples), Go in [GoMEOS-Examples](https://github.com/MobilityDB/GoMEOS-Examples) and Rust in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples); in SQL, those of [MobilityDuck](https://github.com/MobilityDB/MobilityDuck/tree/main/examples); and those of the two volumes of the book, [MobilityDataScienceBook](https://github.com/MobilityDB/MobilityDataScienceBook) and [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2).
 
 ### 🟦 Cloud and deployment
 
@@ -132,7 +132,7 @@ Each viewer animates the trips of any engine: it reads them from a file of MEOS 
 
 ### 🎓 Education and workshops
 
-- **[MobilityDB-workshop](https://github.com/MobilityDB/MobilityDB-workshop)** — hands-on workshop materials.
+- **[MobilityWorkshop](https://github.com/MobilityDB/MobilityWorkshop)** — hands-on workshop materials.
 - **[MobilityDataScienceBook](https://github.com/MobilityDB/MobilityDataScienceBook)** — companion datasets and scripts for the textbook.
 
 ### 📖 Documentation and websites
@@ -144,7 +144,7 @@ Each viewer animates the trips of any engine: it reads them from a file of MEOS 
 
 - **[MobilityDB-Semantic](https://github.com/MobilityDB/MobilityDB-Semantic)** — semantic trajectories in MobilityDB; reproducible artifacts accompanying the research.
 - **[MobilityDB-TPCDS](https://github.com/MobilityDB/MobilityDB-TPCDS)** — a TPC-DS-based temporal data-warehouse benchmark; reproducible artifacts accompanying the [temporal-OLAP article](https://link.springer.com/article/10.1007/s00778-024-00889-2).
-- **[FoundationModel](https://github.com/MobilityDB/FoundationModel)** — a semantics-enriched trajectory foundation model for urban and maritime mobility: enrichment pipelines and a Transformer-based encoder; the code of the accompanying Master's thesis.
+- **[MobilityFoundationModel](https://github.com/MobilityDB/MobilityFoundationModel)** — a semantics-enriched trajectory foundation model for urban and maritime mobility: enrichment pipelines and a Transformer-based encoder; the code of the accompanying Master's thesis.
 - **[MobilityDB-Brussels](https://github.com/MobilityDB/MobilityDB-Brussels)** — ingestion, alarms and visualization of real-time Brussels public-transport data (STIB) with MobilityDB, PyMEOS and Kafka; the code of the accompanying Master's thesis.
 
 ### 🗂️ Indexing primitives
@@ -176,7 +176,7 @@ Preserved in read-only form for historical reference and to keep existing links 
 | Use the SQL surface | [MobilityDB](https://github.com/MobilityDB/MobilityDB) (PostgreSQL), [MobilityDuck](https://github.com/MobilityDB/MobilityDuck) (DuckDB), or [MobilitySpark](https://github.com/MobilityDB/MobilitySpark) (Spark) |
 | Process trajectories as streams | [MobilityNebula](https://github.com/MobilityDB/MobilityNebula) (NebulaStream), [MobilityKafka](https://github.com/MobilityDB/MobilityKafka) (Kafka), or [MobilityFlink](https://github.com/MobilityDB/MobilityFlink) (Flink) |
 | Serve or call MEOS over HTTP | [MobilityAPI](https://github.com/MobilityDB/MobilityAPI) — [OGC API – Moving Features](https://www.ogc.org/standards/ogc-api-moving-features/) over feature collections; [MEOS-API](https://github.com/MobilityDB/MEOS-API) — an OpenAPI 3.1 contract, an MCP tool manifest and a runtime server over the MEOS algebra |
-| See trips move on a map | [MOVE](https://github.com/MobilityDB/move) in QGIS, [MobilityDeck](https://github.com/MobilityDB/MobilityDeck) for many trips or a stream in the browser, [MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet) for a light page, [MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers) or [MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer) with OGC services |
+| See trips move on a map | [MOVE](https://github.com/MobilityDB/move) in QGIS, [MobilityDeck](https://github.com/MobilityDB/MobilityDeck) for many trips or a stream in the browser, [MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet) for a light page, [MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers) with other layers and OGC services, [MobilityWMS](https://github.com/MobilityDB/MobilityWMS) over the layers of a GeoServer or a MapServer |
 | Move data between engines / build a lakehouse | Parquet / *TemporalParquet*; the **[MobilityLakehouse](https://github.com/MobilityDB/MobilityLakehouse)** stores to [Apache Iceberg](https://iceberg.apache.org/) under an Iceberg REST catalog such as [Apache Polaris](https://polaris.apache.org/), read by MobilityDB, MobilityDuck and MobilitySpark — start at the [MobilityLakehouse](https://github.com/MobilityDB/MobilityLakehouse) repository |
 | Use MEOS from your language | [PyMEOS](https://github.com/MobilityDB/PyMEOS) (Python), [JMEOS](https://github.com/MobilityDB/JMEOS) (Java / JVM), [GoMEOS](https://github.com/MobilityDB/GoMEOS) (Go), [meos-rs](https://github.com/MobilityDB/meos-rs) (Rust), [MEOS.NET](https://github.com/MobilityDB/MEOS.NET) (.NET / C#), or [MEOS.js](https://github.com/MobilityDB/MEOS.js) (JavaScript / TypeScript) |
 | Cite the project in academic work | The book reference above; or the `CITATION.cff` of any binding repo |
