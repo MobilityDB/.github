@@ -109,7 +109,7 @@ Each viewer animates the trips of any engine: it reads them from a file of MEOS 
 - **[MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet)** · [Leaflet](https://leafletjs.com/) — the lightest web page.
 - **[MobilityGeoServer](https://github.com/MobilityDB/MobilityGeoServer)** · [GeoServer](https://geoserver.org/) — trips over their paths, which MobilityDB computes and a GeoServer publishes.
 - **[MOVE](https://github.com/MobilityDB/move)** · [QGIS](https://qgis.org/) — a plugin for the desktop: the trips of a MobilityDB query, of a file or of a collection, played with the temporal controller.
-- **Notebooks** · [Jupyter](https://jupyter.org/) — [PyMEOS-Examples](https://github.com/MobilityDB/PyMEOS-Examples) in Python and [MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples) in JavaScript, the latter with animated pages and notebooks that run in the browser.
+- **Notebooks** · [Jupyter](https://jupyter.org/) — trips read and computed with MEOS in the language of each binding: Python in [PyMEOS-Examples](https://github.com/MobilityDB/PyMEOS-Examples), JavaScript in [MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples), some of them running in the browser, Java in [JMEOS-Examples](https://github.com/MobilityDB/JMEOS-Examples), Go in [GoMEOS-Examples](https://github.com/MobilityDB/GoMEOS-Examples) and Rust in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples); in SQL, those of [MobilityDuck](https://github.com/MobilityDB/MobilityDuck/tree/main/examples); and those of the two volumes of the book, [MobilityDataScienceBook](https://github.com/MobilityDB/MobilityDataScienceBook) and [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2).
 
 ### 🟦 Cloud and deployment
 
