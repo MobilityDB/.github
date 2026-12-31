@@ -13,7 +13,7 @@ MobilityDB is developed by the Computer & Decision Engineering Department of the
 MobilityDB
 ----------
 
-*   [MobilityDB-workshop](https://github.com/MobilityDB/MobilityDB-workshop): Introduction to MobilityDB illustrated in various usage scenarios
+*   [MobilityWorkshop](https://github.com/MobilityDB/MobilityWorkshop): Introduction to MobilityDB illustrated in various usage scenarios
 *   [MobilityDB-BerlinMOD](https://github.com/MobilityDB/MobilityDB-BerlinMOD): Data generator and benchmark tool based on the [BerlinMOD](https://secondo-database.github.io/BerlinMOD/BerlinMOD.html) benchmark. The data generator takes input data from [Open Street Map](https://www.openstreetmap.org/) and uses [pgRouting](https://pgrouting.org/) to generate routes between pairs of source and target locations.
 
 Programming Languages

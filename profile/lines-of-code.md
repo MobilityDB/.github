@@ -33,7 +33,7 @@ least a quarter of the code of the largest one.
 | **Benchmark, index and workshop** | | | | | | | |
 | [MobilityDB-BerlinMOD](https://github.com/MobilityDB/MobilityDB-BerlinMOD) | `2b841e1` 2026-11-08 | 67 | 1,810 | 3,072 | 23,747 | 23,747 | SVG, SQL |
 | [mest](https://github.com/MobilityDB/mest) | `6878af9` 2026-11-27 | 228 | 16,173 | 22,250 | 83,764 | 83,764 | C |
-| [MobilityDB-workshop](https://github.com/MobilityDB/MobilityDB-workshop) | `8416aac` 2026-11-27 | 17 | 292 | 50 | 4,276 | 4,276 | XML |
+| [MobilityWorkshop](https://github.com/MobilityDB/MobilityWorkshop) | `8416aac` 2026-11-27 | 17 | 292 | 50 | 4,276 | 4,276 | XML |
 | **Total** | | **5,161** | **239,263** | **477,906** | **3,225,986** | **2,144,676** | |
 
 | Group | Code | Code w/o data |
@@ -64,7 +64,7 @@ row counts the files it adds or modifies over its NebulaStream base `6c63b6acb1`
   each binding is generated is measured by the generation plan of MobilityDB
   ([#3928](https://github.com/MobilityDB/MobilityDB/pull/3928)), table *How much of each binding is
   generated*.
-- **MobilityDB-workshop** is mostly prose: its XML lines are the seven DocBook chapters of the
+- **MobilityWorkshop** is mostly prose: its XML lines are the seven DocBook chapters of the
   workshop (AIS, AIS dashboard, flight data dashboard, GPX, GTFS, location history, and the book
   file), with their SQL listings inline; its other tracked files are PNG figures, zipped datasets
   and a LaTeX style file, which cloc does not count.
@@ -576,7 +576,7 @@ SUM:                           228          16173          22250          83764
 
 </details>
 
-<details><summary>MobilityDB-workshop</summary>
+<details><summary>MobilityWorkshop</summary>
 
 ```
 -------------------------------------------------------------------------------

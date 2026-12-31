@@ -24,7 +24,7 @@ REPO_GROUPS=(
   "Language bindings|PyMEOS PyMEOS-CFFI JMEOS MEOS.NET MEOS.js GoMEOS meos-rs"
   "Databases and stream processors|MobilityDuck MobilitySpark MobilityFlink MobilityKafka MobilityNebula"
   "APIs and catalog|MobilityAPI MEOS-API"
-  "Benchmark, index and workshop|MobilityDB-BerlinMOD mest MobilityDB-workshop"
+  "Benchmark, index and workshop|MobilityDB-BerlinMOD mest MobilityWorkshop"
 )
 # The groups whose total is that of the bindings
 BINDING_GROUPS="Language bindings|Databases and stream processors|APIs and catalog"

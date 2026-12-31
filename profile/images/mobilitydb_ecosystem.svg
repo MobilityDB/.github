@@ -39,7 +39,7 @@
   <rect x="608" y="108" width="136" height="26" rx="6" fill="#fde3c4" stroke="#f5b878" stroke-width="1"/>
   <text x="676" y="126" text-anchor="middle" font-size="12" font-weight="600" fill="#5a2d0c">Notebooks</text>
   <rect x="456" y="140" width="136" height="26" rx="6" fill="#fde3c4" stroke="#f5b878" stroke-width="1"/>
-  <text x="524" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#5a2d0c">GeoServer</text>
+  <text x="524" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#5a2d0c">WMS</text>
   <rect x="608" y="140" width="136" height="26" rx="6" fill="#fde3c4" stroke="#f5b878" stroke-width="1"/>
   <text x="676" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#5a2d0c">MOVE (QGIS)</text>
 
