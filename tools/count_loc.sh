@@ -21,7 +21,7 @@ NES=https://github.com/nebulastream/nebulastream.git
 
 REPO_GROUPS=(
   "Core|MobilityDB"
-  "Language bindings|PyMEOS PyMEOS-CFFI JMEOS MEOS.NET MEOS.js GoMEOS meos-rs"
+  "Language bindings|PyMEOS PyMEOS-CFFI JMEOS MEOS.NET MEOS.js GoMEOS meos-rs MEOS.jl"
   "Databases and stream processors|MobilityDuck MobilitySpark MobilityFlink MobilityKafka MobilityNebula"
   "APIs and catalog|MobilityAPI MEOS-API"
   "Benchmark, index and workshop|MobilityDB-BerlinMOD mest MobilityWorkshop"

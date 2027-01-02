@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 595" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
   <title>MobilityDB Ecosystem</title>
-  <desc>Architecture diagram. MEOS (canonical C library) is the broad foundation at the center; SQL layers (MobilityDB, MobilityDuck, MobilitySpark), Stream layers (MobilityNebula on the edge, MobilityKafka as the streaming transport backbone, MobilityFlink for cloud stream processing), HTTP/API (MobilityAPI's OGC API – Moving Features plus the MEOS-API OpenAPI/MCP/runtime contracts), and language bindings (PyMEOS, JMEOS, meos-rs, GoMEOS, MEOS.NET, MEOS.js) sit as peer surfaces above; MEOS-API is a side codegen catalog (IDL JSON + shape catalog) that generates the bindings and the HTTP API contracts; application platforms, visualization, and cloud deployment form the top layer; a portable-data interchange band beneath MEOS in green carries TemporalParquet and the MobilityLakehouse. Each box's color matches the colored-square marker on the matching README section; every inner box names one ecosystem component with a uniform 16px border to its enclosing box; one font size for all box content and one for all box titles.</desc>
+  <desc>Architecture diagram. MEOS (canonical C library) is the broad foundation at the center; SQL layers (MobilityDB, MobilityDuck, MobilitySpark), Stream layers (MobilityNebula on the edge, MobilityKafka as the streaming transport backbone, MobilityFlink for cloud stream processing), HTTP/API (MobilityAPI's OGC API – Moving Features plus the MEOS-API OpenAPI/MCP/runtime contracts), and language bindings (PyMEOS, JMEOS, meos-rs, GoMEOS, MEOS.NET, MEOS.js, MEOS.jl) sit as peer surfaces above; MEOS-API is a side codegen catalog (IDL JSON + shape catalog) that generates the bindings and the HTTP API contracts; application platforms, visualization, and cloud deployment form the top layer; a portable-data interchange band beneath MEOS in green carries TemporalParquet and the MobilityLakehouse. Each box's color matches the colored-square marker on the matching README section; every inner box names one ecosystem component with a uniform 16px border to its enclosing box; one font size for all box content and one for all box titles.</desc>
 
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
@@ -96,18 +96,20 @@
   <!-- Language Bindings (purple 🟪) — 2-col grid -->
   <rect x="888" y="200" width="252" height="140" rx="10" fill="#AA8ED6" stroke="#8868bd" stroke-width="2"/>
   <text x="1014" y="224" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Language Bindings</text>
-  <rect x="904" y="234" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="957" y="252" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">PyMEOS</text>
-  <rect x="1018" y="234" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="1071" y="252" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">JMEOS</text>
-  <rect x="904" y="266" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="957" y="284" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">GoMEOS</text>
-  <rect x="1018" y="266" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="1071" y="284" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">meos-rs</text>
-  <rect x="904" y="298" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="957" y="316" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">MEOS.NET</text>
-  <rect x="1018" y="298" width="106" height="26" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
-  <text x="1071" y="316" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">MEOS.js</text>
+  <rect x="904" y="232" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="957" y="246" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">PyMEOS</text>
+  <rect x="1018" y="232" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="1071" y="246" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">JMEOS</text>
+  <rect x="904" y="256" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="957" y="270" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">GoMEOS</text>
+  <rect x="1018" y="256" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="1071" y="270" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">meos-rs</text>
+  <rect x="904" y="280" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="957" y="294" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">MEOS.NET</text>
+  <rect x="1018" y="280" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="1071" y="294" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">MEOS.js</text>
+  <rect x="961" y="304" width="106" height="20" rx="6" fill="#efe9f8" stroke="#cdbce8" stroke-width="1"/>
+  <text x="1014" y="318" text-anchor="middle" font-size="12" fill="#4c2f7a" font-weight="600">MEOS.jl</text>
 
   <!-- Peer -> MEOS arrows -->
   <line x1="186" y1="340" x2="200" y2="380" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>

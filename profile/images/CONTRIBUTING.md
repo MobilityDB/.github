@@ -30,7 +30,7 @@ The figure uses these category colors. When adding a new node, match the convent
 | Core C library | `#1f2937` | MEOS |
 | SQL layers | `#2563eb` | MobilityDB, MobilityDuck |
 | HTTP / API | `#10b981` | MobilityAPI |
-| Language bindings | `#a855f7` | PyMEOS, JMEOS, meos-rs, GoMEOS, MEOS.NET, MEOS.js |
+| Language bindings | `#a855f7` | PyMEOS, JMEOS, meos-rs, GoMEOS, MEOS.NET, MEOS.js, MEOS.jl |
 | Tooling | `#a16207` | MEOS-API |
 | Application platforms | `#eab308` | Spark, Flink, Kafka, Nebula, Pandas, OpenTripPlanner, MapMatching |
 | Visualization | `#f97316` | Deck, OpenLayers, Leaflet, Notebooks, WMS (GeoServer, MapServer), MOVE (QGIS) |
