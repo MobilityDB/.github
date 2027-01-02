@@ -33,7 +33,7 @@ The size of each repository is in **[Lines of code](lines-of-code.md)**.
 
 ## Repository map
 
-<img src="https://raw.githubusercontent.com/MobilityDB/.github/main/profile/images/mobilitydb_ecosystem.svg?v=5" width="800" alt="MobilityDB Ecosystem — MEOS C core as the foundation; MobilityDB/MobilityDuck/MobilitySpark SQL layers, MobilityNebula/MobilityKafka/MobilityFlink stream layers, MobilityAPI plus the MEOS-API OpenAPI/MCP/runtime contracts as the HTTP/API layer, and six language bindings as peer surfaces; MEOS-API as a side codegen catalog (IDL JSON + shape catalog); application, visualization and cloud as the top layer; a portable-data band (TemporalParquet, MobilityLakehouse) beneath MEOS" />
+<img src="https://raw.githubusercontent.com/MobilityDB/.github/main/profile/images/mobilitydb_ecosystem.svg?v=6" width="800" alt="MobilityDB Ecosystem — MEOS C core as the foundation; MobilityDB/MobilityDuck/MobilitySpark SQL layers, MobilityNebula/MobilityKafka/MobilityFlink stream layers, MobilityAPI plus the MEOS-API OpenAPI/MCP/runtime contracts as the HTTP/API layer, and seven language bindings as peer surfaces; MEOS-API as a side codegen catalog (IDL JSON + shape catalog); application, visualization and cloud as the top layer; a portable-data band (TemporalParquet, MobilityLakehouse) beneath MEOS" />
 
 Each section below maps to a colored box in the figure (its heading marker matches the box color); the figure draws the main components of each box, and the bullets list all of them.
 
@@ -55,7 +55,7 @@ The interchange band drawn beneath MEOS: trajectories move between the engines a
 - **IDL JSON** (`meos-idl.json`) — the function and type catalog.
 - **Shape-metadata catalog** — argument/return shape annotations for faithful code generation.
 
-From this catalog the ecosystem generates the **language bindings** (PyMEOS, JMEOS, GoMEOS, meos-rs, MEOS.NET, MEOS.js — JMEOS also backs the MobilityFlink and MobilityKafka stream layers) and the **HTTP API contracts** (OpenAPI / MCP / runtime server, shown in the HTTP / API layer below).
+From this catalog the ecosystem generates the **language bindings** (PyMEOS, JMEOS, GoMEOS, meos-rs, MEOS.NET, MEOS.js, MEOS.jl — JMEOS also backs the MobilityFlink and MobilityKafka stream layers) and the **HTTP API contracts** (OpenAPI / MCP / runtime server, shown in the HTTP / API layer below).
 
 ### 🟦 SQL layers
 
@@ -92,6 +92,7 @@ Each binding follows its language community's naming convention.
 - **[meos-rs](https://github.com/MobilityDB/meos-rs)** — Rust; safe bindings to MEOS; examples in [meos-rs-examples](https://github.com/MobilityDB/meos-rs-examples).
 - **[MEOS.NET](https://github.com/MobilityDB/MEOS.NET)** — .NET / C#; MEOS for the .NET runtime; examples in [MEOS.NET-Examples](https://github.com/MobilityDB/MEOS.NET-Examples).
 - **[MEOS.js](https://github.com/MobilityDB/MEOS.js)** — JavaScript / TypeScript; MEOS in the browser and Node; examples in [MEOS.js-Examples](https://github.com/MobilityDB/MEOS.js-Examples).
+- **[MEOS.jl](https://github.com/MobilityDB/MEOS.jl)** — Julia; the types, methods and operators of MobilityDB as methods of Julia; examples in [MEOS.jl-Examples](https://github.com/MobilityDB/MEOS.jl-Examples).
 
 ### 🟨 Application platforms
 
@@ -178,7 +179,7 @@ Preserved in read-only form for historical reference and to keep existing links 
 | Serve or call MEOS over HTTP | [MobilityAPI](https://github.com/MobilityDB/MobilityAPI) — [OGC API – Moving Features](https://www.ogc.org/standards/ogc-api-moving-features/) over feature collections; [MEOS-API](https://github.com/MobilityDB/MEOS-API) — an OpenAPI 3.1 contract, an MCP tool manifest and a runtime server over the MEOS algebra |
 | See trips move on a map | [MOVE](https://github.com/MobilityDB/move) in QGIS, [MobilityDeck](https://github.com/MobilityDB/MobilityDeck) for many trips or a stream in the browser, [MobilityLeaflet](https://github.com/MobilityDB/MobilityLeaflet) for a light page, [MobilityOpenLayers](https://github.com/MobilityDB/MobilityOpenLayers) with other layers and OGC services, [MobilityWMS](https://github.com/MobilityDB/MobilityWMS) over the layers of a GeoServer or a MapServer |
 | Move data between engines / build a lakehouse | Parquet / *TemporalParquet*; the **[MobilityLakehouse](https://github.com/MobilityDB/MobilityLakehouse)** stores to [Apache Iceberg](https://iceberg.apache.org/) under an Iceberg REST catalog such as [Apache Polaris](https://polaris.apache.org/), read by MobilityDB, MobilityDuck and MobilitySpark — start at the [MobilityLakehouse](https://github.com/MobilityDB/MobilityLakehouse) repository |
-| Use MEOS from your language | [PyMEOS](https://github.com/MobilityDB/PyMEOS) (Python), [JMEOS](https://github.com/MobilityDB/JMEOS) (Java / JVM), [GoMEOS](https://github.com/MobilityDB/GoMEOS) (Go), [meos-rs](https://github.com/MobilityDB/meos-rs) (Rust), [MEOS.NET](https://github.com/MobilityDB/MEOS.NET) (.NET / C#), or [MEOS.js](https://github.com/MobilityDB/MEOS.js) (JavaScript / TypeScript) |
+| Use MEOS from your language | [PyMEOS](https://github.com/MobilityDB/PyMEOS) (Python), [JMEOS](https://github.com/MobilityDB/JMEOS) (Java / JVM), [GoMEOS](https://github.com/MobilityDB/GoMEOS) (Go), [meos-rs](https://github.com/MobilityDB/meos-rs) (Rust), [MEOS.NET](https://github.com/MobilityDB/MEOS.NET) (.NET / C#), [MEOS.js](https://github.com/MobilityDB/MEOS.js) (JavaScript / TypeScript), or [MEOS.jl](https://github.com/MobilityDB/MEOS.jl) (Julia) |
 | Cite the project in academic work | The book reference above; or the `CITATION.cff` of any binding repo |
 
 ## Acknowledgements
